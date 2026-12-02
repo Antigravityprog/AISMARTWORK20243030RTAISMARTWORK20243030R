@@ -1,0 +1,100 @@
+ANTIGRAVITY M1 RECOVERY & COMPLETION PROMPT
+(Portfolio Workspace Recovery, M1 UI Refinement, File Resource System)
+
+IMPORTANT:
+The previous Antigravity workspace/files appear to have disappeared. Do NOT immediately start a new project, overwrite files, or assume the workspace is empty. Recover and continue the established university-student portfolio project.
+
+PHASE 0 — WORKSPACE DISCOVERY & SAFE RECOVERY
+1. Inspect the current workspace root, folders, files, Git status, Git branches, and existing project configurations.
+2. Search reasonable workspace locations for the portfolio project, backups, ZIP bundles, portfolio-m1-bundle.txt, and prior versions. Do not indiscriminately scan unrelated/private directories.
+3. Identify the likely project directory and report findings before destructive changes.
+4. Preserve unrelated folders and projects, especially ebook/, #Project/, and other work. Do not delete, rename, or overwrite them.
+5. Use an existing project as baseline if found. If partial files exist, recover cautiously and compare with available backups/bundles.
+6. If project files cannot be recovered, reconstruct only from available local bundles, backup files, and documented requirements. Label reconstructed files and missing/uncertain parts; do not claim exact recovery without evidence.
+7. Before edits, create a timestamped backup of the identified portfolio project or recovery copy. Avoid copying secrets or unrelated personal files.
+8. Document recovery status: recovered, reconstructed, missing, or not verified.
+
+PHASE 1 — ESTABLISHED PROJECT REQUIREMENTS
+Restore/retain the university-student portfolio concept:
+- Public sections: Home, About, Projects, Research, Motion, Gallery, Archive, Contact.
+- Design: polished, minimal, Apple-product-page-inspired (not a copy); white, deep navy, soft gray, cyan/blue accents; strong typography, generous spacing, subtle motion, responsive.
+- Korean and English support; light/dark mode.
+- Project cards, filters, project details, resource links.
+- Responsive/mobile navigation.
+- Contact links and appropriate copy/download interactions.
+- Music toggle if present, respecting browser autoplay restrictions.
+- Admin features must not appear on public pages.
+- Do not invent biography, achievements, awards, or research results. Use clearly labeled placeholders.
+- Technology baseline: React + Vite + JavaScript + CSS + SVG; static frontend first.
+- Publishing target: GitHub + Netlify.
+- Preserve existing structure and working code.
+
+PHASE 2 — M1 UI AND CONTENT COMPLETION
+Inspect and improve each section without unnecessarily redesigning working components:
+- Home: clear identity/intro, visual hierarchy, navigation to key work.
+- About: structured editable placeholders.
+- Projects: cards, categories/tags, filters, detail views.
+- Research: analysis/research presentation and resource links.
+- Motion: previews/links and clear unavailable states.
+- Gallery: responsive gallery and sensible empty states.
+- Archive: folder/category organization, search/filter/sort, resources.
+- Contact: functional contact actions where possible.
+Improve typography, spacing, transitions, accessibility, responsive behavior, and consistency. Do not add fake content or fake functionality merely to make the site look populated.
+
+PHASE 3 — FILE RESOURCE DISPLAY (IMPORTANT)
+Create a reusable file-resource display component for project pages and Archive. Display:
+- Human-readable title and filename
+- File-type icon and extension
+- File size (if known)
+- Short description/purpose
+- Date (if known)
+- Visibility status in admin context
+- Preview action when supported
+- Download action when supported
+
+Support PDF, PPT/PPTX, DOC/DOCX, XLS/XLSX, CSV, images, video, audio, ZIP/archives, code and notebooks where feasible.
+- PDF: browser preview where possible.
+- Images: preview.
+- Video/audio: playback where supported.
+- Office documents/datasets: preview only where feasible; otherwise download and explain.
+- Unsupported formats: indicate download required.
+- No misleading or inert buttons.
+
+Visitors should easily understand and access project resources. Only explicitly public resources should be shown publicly.
+
+PHASE 4 — ADMIN UPLOAD PREPARATION
+Prepare UI/data structure for:
+- Upload files
+- Edit title, description, category, metadata
+- Folder/subfolder organization
+- Public/private visibility
+- Replace/delete resources
+- Search/filter/sort
+- Associate files with projects
+
+Keep admin controls separate from public website. Static frontend cannot provide reliable permanent online storage by itself. Do not claim frontend-only uploads are stored online. Prepare a secure integration boundary for later Supabase Storage and authentication. Never expose secret keys or insecure upload permissions. Do not implement fake login or falsely claim security.
+
+PHASE 5 — BUILD, TEST, QA
+Node/npm have been installed and the local site previously ran at localhost:5173. Attempt actual verification:
+1. Inspect package scripts and dependencies.
+2. Install dependencies only if needed.
+3. Run production build.
+4. Start dev/preview server as appropriate.
+5. Verify navigation, filters/details, KO/EN, theme, responsiveness, file preview/download, console errors if browser tooling is available.
+6. Mark features NOT VERIFIED if browser testing is unavailable.
+7. Resolve errors safely; avoid unrelated changes.
+8. Review security-sensitive areas and public/private visibility.
+
+PHASE 6 — DOCUMENTATION
+Update/create PROJECT_STATUS.md, QA_CHECKLIST.md, README.md, ROADMAP_M2_M7.md, RECOVERY_REPORT.md.
+Document recovery sources/findings, backup location, files changed, implemented features, build and QA results, unfinished/blocked items, reconstructed/placeholders, local run instructions, Netlify setup (build npm run build, publish dist; Base directory depends on Git root), and recommended next steps.
+
+PHASE 7 — FINAL RESPONSE
+Report what was found/recovered, backup created, modifications, build/test results, unfinished items, and exact next step.
+
+STRICT CONSTRAINTS:
+- Do not restart from scratch unless recovery proves necessary.
+- Do not overwrite unrelated files.
+- Do not silently remove requirements or simplify features.
+- Do not invent test results or content.
+- Prefer small, verifiable changes and preserve the established baseline.

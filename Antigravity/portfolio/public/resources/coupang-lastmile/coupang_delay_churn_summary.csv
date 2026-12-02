@@ -1,0 +1,6 @@
+delay_experiences_3m,actual_churn_rate_pct,sample_note,source_reference
+0,8.18,Baseline (0 delays),"ebook/content.js Page 7 (Hallym PBL Synthetic Dataset)"
+1,11.82,1 delay experience,"ebook/content.js Page 7 (Hallym PBL Synthetic Dataset)"
+2,16.40,2 delay experiences,"ebook/content.js Page 7 (Hallym PBL Synthetic Dataset)"
+3,22.67,3 delay experiences,"ebook/content.js Page 7 (Hallym PBL Synthetic Dataset)"
+4+,36.15,"n=130 (interpret with caution)","ebook/content.js Page 7 (Hallym PBL Synthetic Dataset)"
